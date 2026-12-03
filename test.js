@@ -1985,6 +1985,16 @@ const unittests = [
         "mathml": "<mrow><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>]</mo></mrow><mo>=</mo><mrow><mo>{</mo><mi>x</mi><mo>∈</mo><mo>ℝ</mo><mrow><mo>∣</mo></mrow><mi>a</mi><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mi>b</mi><mo>}</mo></mrow>"
     },
     {
+        "input": "{2n | n in NN, n <= 5}",
+        "tex": "\\left \\lbrace 2 n \\mid n \\in \\mathbb{N} , n \\le 5 \\right \\rbrace",
+        "mathml": "<mrow><mo>{</mo><mn>2</mn><mi>n</mi><mrow><mo>∣</mo></mrow><mi>n</mi><mo>∈</mo><mo>ℕ</mo><mo>,</mo><mi>n</mi><mo>≤</mo><mn>5</mn><mo>}</mo></mrow>"
+    },
+    {
+        "input": "{x in RR | x > 0, x != 1}",
+        "tex": "\\left \\lbrace x \\in \\mathbb{R} \\mid x > 0 , x \\ne 1 \\right \\rbrace",
+        "mathml": "<mrow><mo>{</mo><mi>x</mi><mo>∈</mo><mo>ℝ</mo><mrow><mo>∣</mo></mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mi>x</mi><mo>≠</mo><mn>1</mn><mo>}</mo></mrow>"
+    },
+    {
         "input": "abc-123.45^-1.1",
         "tex": "a b c - 123.45^{- 1.1}",
         "mathml": "<mi>a</mi><mi>b</mi><mi>c</mi><mo>-</mo><msup><mn>123.45</mn><mrow><mo>-</mo><mn>1.1</mn></mrow></msup>"

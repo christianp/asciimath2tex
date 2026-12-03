@@ -850,7 +850,8 @@ export default class AsciiMathParser {
             }
             const firsttex = firsts.map(e=>e.tex).join(' ');
             const mid = last.left;
-            const lasttex = last.middle.exprs.map(e=>e.tex).join(' ');
+            // Use the list's own TeX, which keeps the commas between its items (`{2n | n in NN, n <= 5}`).
+            const lasttex = last.middle.tex;
             const nr = last.right;
             return {tex: `\\left ${l.tex} ${firsttex} ${mid.def.mid_tex} ${lasttex} \\right ${nr.tex}`, pos: pos, end: end, left: l, right: nr, middle: {tex: `${firsttex} ${mid.def.mid_tex} ${lasttex}`, exprs: firsts.concat([mid,last.middle]), pos: middle.pos, end: last.middle.end, ttype: 'expression_list'}};
         }
